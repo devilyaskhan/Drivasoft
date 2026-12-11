@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="Drivasoft projects — purposeful digital products, platforms, and AI solutions built with real-world impact.">
+  <title>Projects | Drivasoft</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    :root{--pj-bg:#000000;--pj-surface:#141414;--pj-surface-2:#141414;--pj-line:rgba(255,255,255,.1);--pj-line-2:rgba(255,255,255,.16);--pj-text:#FFFFFF;--pj-muted:rgba(255,255,255,.78);--pj-accent:#FF5A1F;--pj-accent-2:#FF8A3D;--pj-max:1240px;}
+    html,body{overflow-x:clip;}
+    body.projects-page{margin:0;background:var(--pj-bg);color:var(--pj-text);font-family:'Inter',system-ui,-apple-system,sans-serif;}
+    .projects-page *,.projects-page *::before,.projects-page *::after{box-sizing:border-box;}
+    .projects-page img{display:block;max-width:100%;}
+    .projects-page a{text-decoration:none;color:inherit;}
+    .projects-page .site-header{background:rgba(9,9,11,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);}
+    .projects-page .site-header.scrolled{background:rgba(9,9,11,.96);}
+    .pj-main{padding-top:126px;overflow-x:clip;}
+    .pj-container{width:min(var(--pj-max),calc(100% - 48px));margin:0 auto;}
+    .pj-eyebrow{display:inline-flex;align-items:center;gap:12px;color:var(--pj-accent);font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;}
+    .pj-eyebrow::before{content:"";width:28px;height:2px;background:var(--pj-accent);border-radius:2px;flex:0 0 auto;}
+    .pj-hero{position:relative;min-height:430px;display:flex;align-items:flex-end;padding:56px 0 72px;border-bottom:1px solid var(--pj-line);overflow:hidden;background:#141414;}
+    .pj-hero-bg{position:absolute;inset:0;z-index:0;}
+    .pj-hero-bg img{width:100%;height:100%;object-fit:cover;filter:saturate(.05) brightness(.38) contrast(1.05);}
+    .pj-hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,9,11,.94) 0%,rgba(9,9,11,.78) 45%,rgba(9,9,11,.42) 100%),linear-gradient(180deg,rgba(9,9,11,.12),rgba(9,9,11,.72));}
+    .pj-hero-inner{position:relative;z-index:1;width:min(var(--pj-max),calc(100% - 48px));margin:0 auto;}
+    .pj-breadcrumb{margin:0 0 28px;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.78);}
+    .pj-breadcrumb span{color:rgba(255,255,255,.35);margin:0 10px;}
+    .pj-hero h1{margin:18px 0 20px;max-width:920px;font-family:'Space Grotesk','Inter',sans-serif;font-size:clamp(42px,6.4vw,88px);line-height:.98;letter-spacing:-.05em;font-weight:700;color:#FFFFFF;}
+    .pj-hero h1 .accent{color:var(--pj-accent);}
+    .pj-hero p{margin:0;max-width:700px;font-size:18px;line-height:1.85;color:rgba(255,255,255,.82);}
+    .pj-portfolio{padding:48px 0 84px;}
+    .pj-filters{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 34px;}
+    .pj-filter{appearance:none;border:1px solid rgba(255,255,255,.1);background:transparent;color:rgba(255,255,255,.82);padding:12px 20px;border-radius:8px;font:600 14px/1 'Inter',sans-serif;cursor:pointer;transition:all .22s ease;}
+    .pj-filter:hover{border-color:rgba(255,90,31,.45);color:#fff;}
+    .pj-filter.active{background:linear-gradient(135deg,#FF5A1F 0%,#FF8A3D 100%);border-color:#FF8A3D;color:#FFFFFF;box-shadow:0 10px 24px rgba(255,90,31,.18);}
+    .pj-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;}
+    .pj-card{background:var(--pj-surface);border:1px solid var(--pj-line);border-radius:20px;overflow:hidden;transition:transform .28s ease, border-color .28s ease, box-shadow .28s ease;min-width:0;}
+    .pj-card:hover{transform:translateY(-8px);border-color:rgba(255,90,31,.35);box-shadow:0 24px 50px rgba(0,0,0,.28);}
+    .pj-card-link{display:flex;flex-direction:column;height:100%;color:inherit;}
+    .pj-card-media{position:relative;aspect-ratio:4/3.1;overflow:hidden;background:#141414;}
+    .pj-card-media img{width:100%;height:100%;object-fit:cover;filter:saturate(.2) brightness(.72);transition:transform .55s ease, filter .45s ease;}
+    .pj-card:hover .pj-card-media img{transform:scale(1.04);filter:saturate(.45) brightness(.82);}
+    .pj-card-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.02),rgba(0,0,0,.28));pointer-events:none;}
+    .pj-card-arrow{position:absolute;top:14px;right:14px;width:38px;height:38px;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;background:rgba(15,15,20,.78);border:1px solid rgba(255,255,255,.16);color:#FFFFFF;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 8px 20px rgba(0,0,0,.18);z-index:2;transition:transform .22s ease, background-color .22s ease, border-color .22s ease, color .22s ease, box-shadow .22s ease;pointer-events:none;}
+    .pj-card-arrow svg{display:block;width:18px;height:18px;}
+    .pj-card:hover .pj-card-arrow,.pj-card-link:focus-visible .pj-card-arrow,.pj-card-link:focus .pj-card-arrow{background:linear-gradient(135deg,#FF5A1F 0%,#FF8A3D 100%);border-color:#FF8A3D;color:#FFFFFF;transform:translate(2px,-2px);box-shadow:0 10px 24px rgba(255,138,61,.30);}
+    .pj-card-link:focus-visible{outline:2px solid rgba(255,90,31,.72);outline-offset:3px;border-radius:20px;}
+    .pj-card-body{padding:24px 22px 26px;display:flex;flex-direction:column;gap:10px;}
+    .pj-card-label{margin:0;color:var(--pj-accent);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;}
+    .pj-card h3{margin:0;font-family:'Space Grotesk','Inter',sans-serif;font-size:28px;line-height:1.15;letter-spacing:-.03em;color:#FFFFFF;}
+    .pj-card p{margin:0;color:var(--pj-muted);font-size:15px;line-height:1.75;max-width:34ch;}
+    .pj-card.is-hidden{display:none;}
+    .pj-shares{padding:10px 0 88px;}
+    .pj-shares-head{margin-bottom:34px;}
+    .pj-shares-head h2{margin:18px 0 0;font-family:'Space Grotesk','Inter',sans-serif;font-size:clamp(38px,5.2vw,74px);line-height:1.02;letter-spacing:-.045em;color:#FFFFFF;max-width:900px;}
+    .pj-shares-head h2 .accent{color:var(--pj-accent);}
+    .pj-shares-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid rgba(255,255,255,.06);border-bottom:1px solid rgba(255,255,255,.06);}
+    .pj-share{padding:26px 28px 10px 0;margin-right:28px;border-right:1px solid rgba(255,255,255,.1);min-width:0;}
+    .pj-share:last-child{border-right:0;margin-right:0;padding-right:0;}
+    .pj-share-num{display:block;margin-bottom:34px;font-family:'Space Grotesk','Inter',sans-serif;font-size:18px;font-weight:700;color:var(--pj-accent);letter-spacing:.02em;}
+    .pj-share h3{margin:0;font-size:13px;font-weight:700;line-height:1.6;letter-spacing:.12em;text-transform:uppercase;color:#FFFFFF;max-width:220px;}
+    .pj-cta-wrap{padding:0 0 34px;}
+    .pj-cta{position:relative;display:flex;align-items:flex-end;justify-content:space-between;gap:28px;padding:42px 40px;border-radius:28px;background:linear-gradient(135deg,#141414 0%,#141414 45%,#141414 100%);border:1px solid rgba(255,255,255,.08);overflow:hidden;}
+    .pj-cta::before{content:"";position:absolute;top:-20%;right:-5%;width:420px;height:420px;background:radial-gradient(circle,rgba(255,90,31,.28) 0%,rgba(255,90,31,.08) 28%,transparent 68%);pointer-events:none;filter:blur(10px);}
+    .pj-cta-copy{position:relative;z-index:1;max-width:760px;}
+    .pj-cta-copy .pj-eyebrow{margin-bottom:18px;}
+    .pj-cta h2{margin:0 0 18px;font-family:'Space Grotesk','Inter',sans-serif;font-size:clamp(34px,4.8vw,64px);line-height:1.04;letter-spacing:-.04em;color:#FFFFFF;}
+    .pj-cta h2 .accent{color:var(--pj-accent);}
+    .pj-cta p{margin:0;color:rgba(255,255,255,.82);font-size:17px;line-height:1.8;max-width:620px;}
+    .pj-cta-action{position:relative;z-index:1;flex:0 0 auto;}
+    .pj-btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 28px;border-radius:12px;background:linear-gradient(135deg,#FF5A1F 0%,#FF8A3D 100%);color:#FFFFFF;font-size:15px;font-weight:700;transition:transform .2s ease, background-color .2s ease, box-shadow .2s ease;box-shadow:0 14px 30px rgba(255,90,31,.2);white-space:nowrap;}
+    .pj-btn:hover{filter:brightness(1.06);transform:translateY(-2px);box-shadow:0 12px 28px rgba(255,90,31,.28);}
+    .pj-footer{background:#000000;border-top:1px solid rgba(255,255,255,.07);padding:56px 0 0;}
+    .pj-footer-grid{width:min(var(--pj-max),calc(100% - 48px));margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) repeat(4,minmax(0,.55fr));gap:34px;padding-bottom:34px;}
+    .pj-footer-brand p{margin:0 0 18px;max-width:320px;color:rgba(255,255,255,.78);font-size:14px;line-height:1.8;}
+    .pj-footer-contact{list-style:none;margin:0;padding:0;display:grid;gap:10px;}
+    .pj-footer-contact li,.pj-footer-contact a{color:rgba(255,255,255,.82);font-size:14px;line-height:1.7;}
+    .pj-footer-contact a:hover,.pj-footer-col a:hover{color:var(--pj-accent);}
+    .pj-footer-socials{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap;}
+    .pj-footer-socials a{width:36px;height:36px;border-radius:10px;border:1px solid rgba(255,255,255,.1);display:inline-flex;align-items:center;justify-content:center;color:rgba(255,255,255,.82);background:#141414;}
+    .pj-footer-socials a:hover{color:#fff;border-color:rgba(255,90,31,.45);background:rgba(255,90,31,.08);}
+    .pj-footer-col h4{margin:0 0 16px;color:#FFFFFF;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;}
+    .pj-footer-col a{display:block;padding:6px 0;color:rgba(255,255,255,.78);font-size:14px;line-height:1.6;}
+    .pj-bottom{width:min(var(--pj-max),calc(100% - 48px));margin:0 auto;padding:20px 0 28px;border-top:1px solid rgba(255,255,255,.07);display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;}
+    .pj-bottom-copy{color:rgba(255,255,255,.62);font-size:13px;line-height:1.7;}
+    .pj-top-btn{position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:12px;border:0;background:linear-gradient(135deg,#FF5A1F 0%,#FF8A3D 100%);color:#FFFFFF;display:none;align-items:center;justify-content:center;cursor:pointer;z-index:60;box-shadow:0 12px 28px rgba(255,90,31,.24);}
+    .pj-top-btn.show{display:inline-flex;}
+    .pj-top-btn:hover{filter:brightness(1.06);transform:translateY(-2px);box-shadow:0 12px 28px rgba(255,90,31,.28);}
+    @media (max-width: 1120px){.pj-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.pj-shares-grid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px;}.pj-share:nth-child(2){border-right:0;margin-right:0;padding-right:0;}.pj-footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+    @media (max-width: 760px){.pj-main{padding-top:108px;}.pj-container,.pj-hero-inner,.pj-footer-grid,.pj-bottom{width:min(var(--pj-max),calc(100% - 40px));}.pj-hero{min-height:340px;padding:44px 0 52px;}.pj-hero p{font-size:16px;}.pj-portfolio{padding:38px 0 64px;}.pj-grid{grid-template-columns:1fr;}.pj-card h3{font-size:24px;}.pj-shares-grid{grid-template-columns:1fr;}.pj-share{border-right:0;margin-right:0;padding-right:0;padding-bottom:22px;border-bottom:1px solid rgba(255,255,255,.08);}.pj-share:last-child{border-bottom:0;padding-bottom:0;}.pj-cta{flex-direction:column;align-items:flex-start;padding:30px 24px;}.pj-btn{width:100%;justify-content:center;}.pj-cta-action{width:100%;}}
+    @media (max-width: 520px){.pj-container,.pj-hero-inner,.pj-footer-grid,.pj-bottom{width:min(var(--pj-max),calc(100% - 32px));}.pj-footer-grid{grid-template-columns:1fr;gap:24px;}.pj-filter{width:calc(50% - 6px);justify-content:center;}}
+  </style>
+</head>
+<body class="projects-page">
+<header class="site-header">
+  <div class="top-bar">
+    <div class="top-bar-inner">
+      <div class="top-bar-left">
+        <a href="mailto:hello@drivasoft.com">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          <span>hello@drivasoft.com</span>
+        </a>
+        <span class="top-sep" aria-hidden="true"></span>
+        <a href="tel:+92514592013">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>+92 51 459 2013</span>
+        </a>
+      </div>
+      <div class="top-bar-right">
+        <div class="top-socials">
+          <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg></a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+        </div>
+        <a class="top-quote-btn" href="get-a-quote.html">Get a Quote</a>
+      </div>
+    </div>
+  </div>
+  <div class="header-inner">
+    <a class="brand brand--logo" href="index.html" aria-label="Drivasoft home">
+      <img class="site-logo site-logo--header" src="assets/images/logo.png" alt="Drivasoft logo">
+    </a>
+    <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
+<nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="about.html">About Us</a>
+      <a class="nav-link active" href="projects.html">Projects</a>
+      <div class="nav-item">
+        <button type="button" class="nav-trigger" aria-expanded="false" aria-haspopup="true">Services <i class="chevron" aria-hidden="true"></i></button>
+        <div class="dropdown dropdown-mega" role="menu" aria-label="Services menu">
+          <div class="mega-inner">
+            <div class="mega-grid">
+              <a class="mega-link" href="services.html#health-care" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 8.6a4.5 4.5 0 0 0-7.8-3L12 6.6l-1-1a4.5 4.5 0 0 0-7.8 3c0 1.4.6 2.7 1.6 3.6L12 19.5l7.2-7.3c1-.9 1.6-2.2 1.6-3.6Z"/></svg></span><span class="mega-label">Health Care</span></a><a class="mega-link" href="services.html#ecommerce" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 5-7"/><path d="M14 6h5v5"/></svg></span><span class="mega-label">E-Commerce</span></a><a class="mega-link" href="services.html#media-entertainment" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3Z"/><circle cx="12" cy="13" r="3.2"/></svg></span><span class="mega-label">Media & Entertainment</span></a><a class="mega-link" href="services.html#education" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4.5A2.5 2.5 0 0 1 4.5 2H10a2 2 0 0 1 2 2v16a2 2 0 0 0-2-2H4.5A2.5 2.5 0 0 1 2 15.5z"/><path d="M22 4.5A2.5 2.5 0 0 0 19.5 2H14a2 2 0 0 0-2 2v16a2 2 0 0 1 2-2h5.5a2.5 2.5 0 0 0 2.5-2.5z"/></svg></span><span class="mega-label">Education</span></a><a class="mega-link" href="services.html#oil-gas" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3C9 7 6 10.5 6 14a6 6 0 0 0 12 0c0-3.5-3-7-6-11Z"/><path d="M9 15a3 3 0 0 0 3 3"/></svg></span><span class="mega-label">Oil & Gas</span></a><a class="mega-link" href="services.html#agriculture" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.2"/><path d="m21 15-4.5-4.5L5 22"/></svg></span><span class="mega-label">Agriculture</span></a><a class="mega-link" href="services.html#fintech" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg></span><span class="mega-label">FinTech</span></a><a class="mega-link" href="services.html#ev" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 1.5"/><path d="M10 2h4"/></svg></span><span class="mega-label">EV</span></a><a class="mega-link" href="services.html#on-demand" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-8-8 18-2.2-7.2L3 11Z"/><path d="m10.8 13.2 3.2 3.2"/></svg></span><span class="mega-label">On-Demand</span></a><a class="mega-link" href="services.html#real-estate" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7"/><path d="M5 9v10h14V9"/><path d="M9 19v-5h6v5"/></svg></span><span class="mega-label">Real Estate</span></a><a class="mega-link" href="services.html#automotive" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h-.5A1.5 1.5 0 0 1 3 15.5V13l2.2-4.5A2 2 0 0 1 7 7.5h8.3a2 2 0 0 1 1.6.8L20 12l1 .5v3a1.5 1.5 0 0 1-1.5 1.5H18"/><circle cx="7.5" cy="16.5" r="1.8"/><circle cx="16.5" cy="16.5" r="1.8"/><path d="M9.3 17h5.4"/></svg></span><span class="mega-label">Automotive</span></a><a class="mega-link" href="services.html#fitness-wellness" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 12.5 12 20l-7.5-7.5a4.5 4.5 0 1 1 6.4-6.3l1.1 1.1 1.1-1.1a4.5 4.5 0 1 1 6.4 6.3Z"/><path d="M8 12h2l1 2 2-4 1 2h2"/></svg></span><span class="mega-label">Fitness & Wellness</span></a><a class="mega-link" href="services.html#banking" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/><path d="M6 15h4"/></svg></span><span class="mega-label">Banking</span></a><a class="mega-link" href="services.html#saas" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V4h3"/><path d="M20 7V4h-3"/><path d="M4 17v3h3"/><path d="M20 17v3h-3"/><rect x="8" y="8" width="8" height="8" rx="1"/></svg></span><span class="mega-label">SaaS - Software</span></a><a class="mega-link" href="services.html#social-media" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-8-5 18-4-7-9-3Z"/><path d="M12 14 21 3"/></svg></span><span class="mega-label">Social Media</span></a><a class="mega-link" href="services.html#aviation" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H7a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7z"/><path d="M14 2v5h5"/><path d="M9 13h6"/><path d="M9 17h4"/></svg></span><span class="mega-label">Aviation</span></a><a class="mega-link" href="services.html#insurance" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 20 6v5c0 5.5-3.5 8.5-8 10-4.5-1.5-8-4.5-8-10V6l8-3Z"/><path d="M9.5 9.5 12 7l2.5 2.5L12 12z"/><path d="M7 14.5 9.5 12 12 14.5 9.5 17z"/><path d="M12 14.5 14.5 12 17 14.5 14.5 17z"/></svg></span><span class="mega-label">Insurance</span></a><a class="mega-link" href="services.html#consultants" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v4"/><path d="M15 1v4"/><path d="M9 19v4"/><path d="M15 19v4"/><path d="M1 9h4"/><path d="M1 15h4"/><path d="M19 9h4"/><path d="M19 15h4"/></svg></span><span class="mega-label">Consultants & Professional Firms</span></a><a class="mega-link" href="services.html#restaurant" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10"/><path d="M7 12h3"/><path d="M14 12h3"/><path d="M7 16h3"/></svg></span><span class="mega-label">Restaurant</span></a><a class="mega-link" href="services.html#travel" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 9 11l4 4 7-10"/><path d="M14 5h6v6"/><path d="M3 21h18"/></svg></span><span class="mega-label">Travel</span></a><a class="mega-link" href="services.html#logistics" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 18V6a2 2 0 0 0-2-2H4v14"/><path d="M14 9h4l3 4v5h-7V9Z"/><circle cx="7.5" cy="18" r="2"/><circle cx="17.5" cy="18" r="2"/><path d="M9.5 18h6"/></svg></span><span class="mega-label">Transportation & Logistics</span></a><a class="mega-link" href="services.html#telecommunications" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M10 18h4"/><path d="M10 6h4"/></svg></span><span class="mega-label">Telecommunications</span></a><a class="mega-link" href="services.html#manufacturing" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M13 21V11l6-3v13"/><path d="M8 9h1"/><path d="M8 13h1"/><path d="M8 17h1"/><path d="M16 13h1"/><path d="M16 17h1"/></svg></span><span class="mega-label">Manufacturing</span></a><a class="mega-link" href="services.html#medical-billing" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M12 11v5"/><path d="M9.5 13.5h5"/></svg></span><span class="mega-label">Medical Billing</span></a>
+            </div>
+          </div>
+        </div></div>
+      <a class="nav-link" href="blog.html">Blog</a>
+      <a class="nav-link" href="contact.html">Contact Us</a>
+    </nav>
+  </div>
+</header>
+
+<main class="pj-main">
+  <section class="pj-hero" aria-labelledby="pj-hero-title">
+    <div class="pj-hero-bg" aria-hidden="true">
+      <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1600&q=80" alt="">
+    </div>
+    <div class="pj-hero-inner">
+      <p class="pj-breadcrumb">HOME <span>/</span> PROJECTS</p>
+      <span class="pj-eyebrow">A FEW THINGS WE'VE MADE TOGETHER</span>
+      <h1 id="pj-hero-title">Projects with a point<br><span class="accent">of view.</span></h1>
+      <p>Every project starts with a real-world challenge. Here are a few stories of what can happen when the right people come together.</p>
+    </div>
+  </section>
+
+  <section class="pj-portfolio" aria-label="Projects portfolio">
+    <div class="pj-container">
+      <div class="pj-filters" aria-label="Project filters">
+        <button type="button" class="pj-filter active" data-filter="all">All work</button>
+        <button type="button" class="pj-filter" data-filter="mobile">Mobile</button>
+        <button type="button" class="pj-filter" data-filter="web">Web platforms</button>
+        <button type="button" class="pj-filter" data-filter="ai">AI &amp; data</button>
+      </div>
+
+      <div class="pj-grid" id="pjGrid">
+        <article class="pj-card" data-category="mobile">
+          <a class="pj-card-link" href="contact.html">
+            <div class="pj-card-media">
+              <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=1200&q=80" alt="Misty forest trail representing the Trailform outdoor app" loading="lazy">
+            
+              <span class="pj-card-arrow" aria-label="View more details for Trailform" role="img"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span></div>
+            <div class="pj-card-body">
+              <p class="pj-card-label">MOBILE · OUTDOORS</p>
+              <h3>Trailform — find your way out there</h3>
+              <p>A mobile companion that helps explorers plan routes, track progress, and stay confident off the beaten path.</p>
+            </div>
+          </a>
+        </article>
+        <article class="pj-card" data-category="web">
+          <a class="pj-card-link" href="contact.html">
+            <div class="pj-card-media">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80" alt="Data dashboard interface representing the Orbit platform" loading="lazy">
+            
+              <span class="pj-card-arrow" aria-label="View more details for Orbit" role="img"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span></div>
+            <div class="pj-card-body">
+              <p class="pj-card-label">WEB · DATA PLATFORM</p>
+              <h3>Orbit — clarity from every signal</h3>
+              <p>A web platform that turns scattered data into clear, actionable insight for fast-moving product teams.</p>
+            </div>
+          </a>
+        </article>
+        <article class="pj-card" data-category="ai">
+          <a class="pj-card-link" href="contact.html">
+            <div class="pj-card-media">
+              <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1200&q=80" alt="Fresh healthy meal representing the Nourish app experience" loading="lazy">
+            
+              <span class="pj-card-arrow" aria-label="View more details for Nourish" role="img"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span></div>
+            <div class="pj-card-body">
+              <p class="pj-card-label">AI · CUSTOMER EXPERIENCE</p>
+              <h3>Nourish — a smarter daily ritual</h3>
+              <p>An AI-powered experience that personalizes recommendations and makes healthy choices feel effortless every day.</p>
+            </div>
+          </a>
+        </article>
+        <article class="pj-card" data-category="web">
+          <a class="pj-card-link" href="contact.html">
+            <div class="pj-card-media">
+              <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1200&q=80" alt="Team planning work representing the Fieldnote operations platform" loading="lazy">
+            
+              <span class="pj-card-arrow" aria-label="View more details for Fieldnote" role="img"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span></div>
+            <div class="pj-card-body">
+              <p class="pj-card-label">WEB · OPERATIONS</p>
+              <h3>Fieldnote — less admin, more action</h3>
+              <p>A streamlined operations platform that reduces busywork and gives teams more time to do meaningful work.</p>
+            </div>
+          </a>
+        </article>
+        <article class="pj-card" data-category="mobile">
+          <a class="pj-card-link" href="contact.html">
+            <div class="pj-card-media">
+              <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=80" alt="Friends connecting outdoors representing the Common Ground community app" loading="lazy">
+            
+              <span class="pj-card-arrow" aria-label="View more details for Common Ground" role="img"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span></div>
+            <div class="pj-card-body">
+              <p class="pj-card-label">MOBILE · COMMUNITY</p>
+              <h3>Common Ground — a closer community</h3>
+              <p>A community mobile app designed to bring people together through shared interests, events, and real connection.</p>
+            </div>
+          </a>
+        </article>
+        <article class="pj-card" data-category="ai">
+          <a class="pj-card-link" href="contact.html">
+            <div class="pj-card-media">
+              <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80" alt="Abstract digital globe representing the Atlas knowledge system" loading="lazy">
+            
+              <span class="pj-card-arrow" aria-label="View more details for Atlas" role="img"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span></div>
+            <div class="pj-card-body">
+              <p class="pj-card-label">AI · KNOWLEDGE SYSTEMS</p>
+              <h3>Atlas — answers from your own knowledge</h3>
+              <p>An AI knowledge system that helps teams find trusted answers instantly from the information they already own.</p>
+            </div>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="pj-shares" aria-labelledby="pj-shares-title">
+    <div class="pj-container">
+      <div class="pj-shares-head">
+        <span class="pj-eyebrow">WHAT EVERY PROJECT SHARES</span>
+        <h2 id="pj-shares-title">Craft you can see.<br><span class="accent">Care you can feel.</span></h2>
+      </div>
+      <div class="pj-shares-grid">
+        <div class="pj-share"><span class="pj-share-num">01</span><h3>HUMAN-CENTERED BY DESIGN</h3></div>
+        <div class="pj-share"><span class="pj-share-num">02</span><h3>GROUNDED IN REAL GOALS</h3></div>
+        <div class="pj-share"><span class="pj-share-num">03</span><h3>BUILT TO SCALE WITH YOU</h3></div>
+        <div class="pj-share"><span class="pj-share-num">04</span><h3>BETTER WITH EVERY RELEASE</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pj-cta-wrap" aria-labelledby="pj-cta-title">
+    <div class="pj-container">
+      <div class="pj-cta">
+        <div class="pj-cta-copy">
+          <span class="pj-eyebrow">HAVE A GOOD CHALLENGE?</span>
+          <h2 id="pj-cta-title">We'd love to hear <span class="accent">about it.</span></h2>
+          <p>Let's find out what the right team and a little momentum can unlock.</p>
+        </div>
+        <div class="pj-cta-action">
+          <a class="pj-btn" href="get-a-quote.html">Start a project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pj-footer">
+  <div class="pj-footer-grid">
+    <div class="pj-footer-brand">
+      <a class="brand brand--logo" href="index.html" aria-label="Drivasoft home" style="display:inline-flex;margin-bottom:18px;">
+        <img class="site-logo site-logo--footer" src="assets/images/logo.png" alt="Drivasoft logo">
+      </a>
+      <p>Drivasoft builds intelligent digital products, modern platforms, and AI-enabled solutions that help businesses grow with confidence.</p>
+      <ul class="pj-footer-contact">
+        <li>Office#3, 2nd Floor, Silver City Plaza, G-11 Markaz, Islamabad, Pakistan</li>
+        <li><a href="tel:+92514592013">+92 51 459 2013</a></li>
+        <li><a href="mailto:hello@drivasoft.com">hello@drivasoft.com</a></li>
+      </ul>
+      <div class="pj-footer-socials" aria-label="Social links">
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46H15.2c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/></svg></a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2Zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4h-9Zm10.25 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/></svg></a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.64-1.85 3.37-1.85 3.61 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM3.56 20.45h3.56V9H3.56v11.45Z"/></svg></a>
+        <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+      </div>
+    </div>
+    <div class="pj-footer-col">
+      <h4>Useful Links</h4>
+      <a href="about.html">About Us</a>
+      <a href="projects.html">Projects</a>
+      <a href="services.html">Services</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="get-a-quote.html">Get a Quote</a>
+    </div>
+    <div class="pj-footer-col">
+      <h4>Gallery</h4>
+      <a href="about.html">Our Story</a>
+      <a href="about.html#team">Leadership</a>
+      <a href="about.html#careers">Careers</a>
+      <a href="blog.html">Insights</a>
+    </div>
+    <div class="pj-footer-col">
+      <h4>OUR SERVICES</h4>
+      <a href="services.html#health-care">Health Care</a>
+      <a href="services.html#fintech">FinTech</a>
+      <a href="services.html#ecommerce">E-Commerce</a>
+      <a href="services.html#education">Education</a>
+      <a href="services.html#real-estate">Real Estate</a>
+    </div>
+    <div class="pj-footer-col">
+      <h4>Connect Us</h4>
+      <a href="tel:+92514592013">+92 51 459 2013 (PK)</a>
+      <a href="tel:+12674896694">+1 (267) 489 6694 (US)</a>
+      <a href="mailto:hello@drivasoft.com">hello@drivasoft.com</a>
+      <a href="contact.html">Office locations</a>
+    </div>
+  </div>
+  <div class="pj-bottom">
+    <div class="pj-bottom-copy">© 2026 Drivasoft Technologies. All rights reserved.</div>
+  </div>
+</footer>
+
+<button class="pj-top-btn" id="pjTopBtn" aria-label="Scroll to top" type="button">
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m6 11 6-6 6 6"/></svg>
+</button>
+
+<script src="assets/js/main.js"></script>
+<script>
+  (function () {
+    const buttons = Array.from(document.querySelectorAll('.pj-filter'));
+    const cards = Array.from(document.querySelectorAll('.pj-card'));
+    function applyFilter(filter) {
+      cards.forEach(card => {
+        const match = filter === 'all' || card.dataset.category === filter;
+        card.classList.toggle('is-hidden', !match);
+      });
+    }
+    buttons.forEach(btn => {
+      btn.addEventListener('click', function () {
+        buttons.forEach(b => b.classList.toggle('active', b === btn));
+        applyFilter(btn.dataset.filter || 'all');
+      });
+    });
+    const topBtn = document.getElementById('pjTopBtn');
+    function onScroll() { topBtn.classList.toggle('show', window.scrollY > 500); }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+    topBtn.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+  })();
+</script>
+</body>
+</html>

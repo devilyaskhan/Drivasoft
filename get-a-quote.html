@@ -1,0 +1,762 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="Get a quote from Drivasoft. Share your project details and receive a personalized digital solution built around your goals, timeline, and budget.">
+  <title>Get a Quote | Drivasoft</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    :root{--gq-bg:#000000;--gq-surface:#141414;--gq-surface-2:#141414;--gq-line:rgba(255,255,255,.1);--gq-line-2:rgba(255,255,255,.16);--gq-text:#FFFFFF;--gq-muted:rgba(255,255,255,.78);--gq-accent:#FF5A1F;--gq-accent-soft:rgba(255,90,31,.12);--gq-max:1240px;}
+    html,body{overflow-x:clip;}
+    body.get-quote-page{margin:0;background:var(--gq-bg);color:var(--gq-text);font-family:'Inter',system-ui,-apple-system,sans-serif;}
+    .get-quote-page *,.get-quote-page *::before,.get-quote-page *::after{box-sizing:border-box;}
+    .get-quote-page img{display:block;max-width:100%;}
+    .get-quote-page a{text-decoration:none;}
+    .get-quote-page .site-header{background:rgba(13,13,15,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);}
+    .get-quote-page .site-header.scrolled{background:rgba(13,13,15,.96);}
+    .get-quote-page .main-nav .dropdown:not(.dropdown-mega){background:#141414;border:1px solid rgba(255,255,255,.14);box-shadow:0 18px 40px rgba(0,0,0,.55);z-index:1200;}
+    .get-quote-page .dropdown:not(.dropdown-mega) a{white-space:nowrap;}
+    .get-quote-page .main-nav .dropdown-mega{background:#141414 !important;border-bottom:1px solid rgba(255,255,255,.1) !important;box-shadow:0 20px 45px rgba(0,0,0,.35) !important;}
+    .get-quote-page .dropdown-mega .mega-link{color:#FFFFFF !important;}
+    .get-quote-page .dropdown-mega .mega-link:hover,.get-quote-page .dropdown-mega .mega-link:focus-visible{color:#FFFFFF !important;background:rgba(255,90,31,.18) !important;}
+    .get-quote-page .dropdown-mega .mega-icon{color:#FF8A3D !important;}
+    .gq-main{padding-top:126px;overflow-x:clip;}
+    .gq-container{width:min(var(--gq-max),calc(100% - 48px));margin:0 auto;}
+    .gq-eyebrow{display:inline-flex;align-items:center;gap:12px;color:var(--gq-accent);font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;}
+    .gq-eyebrow::before{content:"";width:28px;height:2px;background:var(--gq-accent);border-radius:2px;flex:0 0 auto;}
+    /* Hero */
+    .gq-hero{position:relative;min-height:360px;display:flex;align-items:center;padding:72px 0 64px;border-bottom:1px solid var(--gq-line);overflow:hidden;background:#141414;}
+    .gq-hero-bg{position:absolute;inset:0;z-index:0;}
+    .gq-hero-bg img{width:100%;height:100%;object-fit:cover;filter:saturate(.15) brightness(.45) contrast(1.05);}
+    .gq-hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,13,15,.92) 0%,rgba(13,13,15,.78) 42%,rgba(13,13,15,.45) 100%),linear-gradient(180deg,rgba(13,13,15,.15),rgba(13,13,15,.55));}
+    .gq-hero-inner{position:relative;z-index:1;width:min(var(--gq-max),calc(100% - 48px));margin:0 auto;}
+    .gq-hero h1{margin:18px 0 16px;max-width:860px;font-family:'Space Grotesk','Inter',sans-serif;font-size:clamp(36px,5.2vw,68px);line-height:1.06;letter-spacing:-.04em;font-weight:700;color:#FFFFFF;}
+    .gq-hero p{margin:0;max-width:720px;font-size:17px;line-height:1.85;color:rgba(255,255,255,.82);}
+    /* Section head */
+    .gq-section{padding:72px 0 40px;}
+    .gq-section-head{margin-bottom:30px;}
+    .gq-section-head .gq-kicker{margin:0 0 12px;color:var(--gq-accent);font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;display:flex;align-items:center;gap:14px;}
+    .gq-section-head .gq-kicker::before{content:"";width:28px;height:2px;background:var(--gq-accent);border-radius:2px;}
+    .gq-section-head h2{margin:0;font-family:'Space Grotesk','Inter',sans-serif;font-size:clamp(30px,4vw,48px);line-height:1.12;letter-spacing:-.03em;color:#FFFFFF;}
+    .gq-section-head p{margin:14px 0 0;max-width:760px;color:var(--gq-muted);font-size:16px;line-height:1.8;}
+    /* Layout */
+    .gq-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:28px;align-items:start;}
+    .gq-card{background:var(--gq-surface);border:1px solid var(--gq-line);border-radius:20px;box-shadow:0 18px 40px rgba(0,0,0,.18);}
+    .gq-form-card{padding:28px;}
+    .gq-form-title{margin:0 0 22px;font-family:'Space Grotesk','Inter',sans-serif;font-size:28px;line-height:1.2;color:#FFFFFF;letter-spacing:-.02em;}
+    .gq-block{padding:22px 0;border-top:1px solid rgba(255,255,255,.07);}
+    .gq-block:first-of-type{padding-top:0;border-top:0;}
+    .gq-block-label{margin:0 0 18px;color:var(--gq-accent);font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;}
+    .gq-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 18px;}
+    .gq-field{display:flex;flex-direction:column;gap:8px;min-width:0;}
+    .gq-field.full{grid-column:1 / -1;}
+    .gq-field label,.gq-label{font-size:12px;font-weight:600;color:#FFFFFF;line-height:1.4;}
+    .gq-field input,.gq-field select,.gq-field textarea{
+      width:100%;min-width:0;height:48px;padding:0 14px;border-radius:10px;border:1px solid rgba(255,255,255,.1);
+      background:#141414;color:#FFFFFF;font:500 14px/1.4 'Inter',sans-serif;outline:none;transition:border-color .2s ease, box-shadow .2s ease, background-color .2s ease;
+    }
+    .gq-field textarea{height:auto;min-height:140px;padding:14px;resize:vertical;line-height:1.7;}
+    .gq-field input::placeholder,.gq-field textarea::placeholder{color:rgba(255,255,255,.62);}
+    .gq-field input:hover,.gq-field select:hover,.gq-field textarea:hover{border-color:rgba(255,255,255,.2);}
+    .gq-field input:focus,.gq-field select:focus,.gq-field textarea:focus{border-color:.rgba(255,90,31,.7);box-shadow:0 0 0 3px .rgba(255,90,31,.12);}
+    .gq-select-wrap{position:relative;min-width:0;}
+    .gq-select-wrap select{appearance:none;-webkit-appearance:none;width:100%;padding-right:42px;cursor:pointer;background-image:none;}
+    .gq-select-caret{position:absolute;right:14px;top:50%;transform:translateY(-50%);color:rgba(255,255,255,.78);pointer-events:none;transition:transform .22s ease,color .2s ease;display:inline-flex;align-items:center;justify-content:center;}
+    .gq-select-wrap:focus-within .gq-select-caret,.gq-select-wrap.is-open .gq-select-caret{transform:translateY(-50%) rotate(180deg);color:#FFFFFF;}
+    .gq-field select option{background:#141414;color:#FFFFFF;}
+    /* Phone picker */
+    .gq-phone-row{display:grid;grid-template-columns:132px minmax(0,1fr);gap:10px;align-items:stretch;}
+    .gq-country{position:relative;min-width:0;}
+    .gq-country-trigger{width:100%;height:48px;padding:0 12px;border-radius:10px;border:1px solid rgba(255,255,255,.1);background:#141414;color:#FFFFFF;display:inline-flex;align-items:center;gap:8px;cursor:pointer;font:500 14px/1 'Inter',sans-serif;}
+    .gq-country-trigger:hover{border-color:rgba(255,255,255,.2);}
+    .gq-country-trigger:focus-visible{outline:2px solid .rgba(255,90,31,.7);outline-offset:2px;}
+    .gq-flag{width:20px;height:15px;object-fit:cover;border-radius:2px;flex:0 0 auto;box-shadow:0 0 0 1px rgba(255,255,255,.08);}
+    .gq-code{font-weight:600;color:#FFFFFF;white-space:nowrap;}
+    .gq-caret{margin-left:auto;color:rgba(255,255,255,.78);transition:transform .18s ease;flex:0 0 auto;}
+    .gq-country-trigger[aria-expanded="true"] .gq-caret{transform:rotate(180deg);}
+    .gq-country-panel{position:absolute;left:0;top:calc(100% + 6px);width:290px;max-width:min(290px,calc(100vw - 64px));background:#141414;border:1px solid rgba(255,255,255,.12);border-radius:12px;box-shadow:0 18px 40px rgba(0,0,0,.45);z-index:120;overflow:hidden;}
+    .gq-country-panel[hidden]{display:none !important;}
+    .gq-country-search-wrap{padding:10px;border-bottom:1px solid rgba(255,255,255,.08);}
+    .gq-country-search{width:100%;height:40px;padding:0 12px;border-radius:8px;border:1px solid rgba(255,255,255,.1);background:#141414;color:#FFFFFF;font:500 13px/1 'Inter',sans-serif;outline:none;}
+    .gq-country-search:focus{border-color:.rgba(255,90,31,.55);}
+    .gq-country-list{list-style:none;margin:0;padding:6px;max-height:220px;overflow-y:auto;overflow-x:hidden;}
+    .gq-country-option{display:flex;align-items:center;gap:10px;padding:10px 10px;border-radius:8px;color:#FFFFFF;font-size:13px;cursor:pointer;}
+    .gq-country-option:hover,.gq-country-option[aria-selected="true"]{background:rgba(255,255,255,.06);color:#fff;}
+    .gq-country-option img{width:20px;height:15px;object-fit:cover;border-radius:2px;flex:0 0 auto;}
+    .gq-country-option span:last-child{margin-left:auto;color:rgba(255,255,255,.78);font-weight:600;}
+    /* Preferred contact method checkboxes */
+    .gq-checks{display:flex;flex-wrap:wrap;gap:24px;align-items:center;min-height:48px;}
+    .gq-check{position:relative;display:inline-flex;align-items:center;gap:9px;cursor:pointer;color:rgba(255,255,255,.82);font-size:14px;font-weight:500;user-select:none;line-height:1;min-width:0;}
+    .gq-check input[type="radio"]{position:absolute;opacity:0;width:1px;height:1px;margin:0;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;}
+    .gq-check-box{width:19px;height:19px;border-radius:5px;border:1.5px solid rgba(255,255,255,.24);background:#141414;display:inline-flex;align-items:center;justify-content:center;color:#fff;transition:border-color .2s ease, background-color .2s ease, box-shadow .2s ease, transform .2s ease;flex:0 0 19px;box-sizing:border-box;}
+    .gq-check-box svg{opacity:0;transform:scale(.45);transition:opacity .18s ease, transform .18s ease;display:block;}
+    .gq-check:hover .gq-check-box{border-color:#FF8A3D;box-shadow:0 0 0 3px rgba(255,138,61,.12);}
+    .gq-check input:focus-visible + .gq-check-box{outline:2px solid rgba(255,138,61,.75);outline-offset:3px;}
+    .gq-check input[type="radio"]:checked + .gq-check-box,.gq-check input:checked + .gq-check-box{background:#FF5A1F;border-color:#FF8A3D;box-shadow:0 0 0 3px rgba(255,138,61,.14);}
+    .gq-check input:checked + .gq-check-box svg{opacity:1;transform:scale(1);}
+    .gq-check input:checked ~ .gq-check-text{color:#ffffff;}
+    .gq-check-text{line-height:1.2;color:rgba(255,255,255,.82);transition:color .2s ease;}
+    /* Upload / verify / submit */
+    .gq-upload{display:flex;align-items:flex-start;gap:14px;flex-wrap:wrap;}
+    .gq-file-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:#141414;color:#FFFFFF;font-size:14px;font-weight:600;cursor:pointer;overflow:hidden;}
+    .gq-file-btn:hover{border-color:.rgba(255,90,31,.45);background:#141414;}
+    .gq-file-btn input{position:absolute;inset:0;opacity:0;cursor:pointer;}
+    .gq-upload-meta{min-width:0;}
+    .gq-upload-meta strong{display:block;font-size:13px;color:#FFFFFF;font-weight:500;word-break:break-word;}
+    .gq-upload-meta p{margin:5px 0 0;font-size:12px;line-height:1.7;color:rgba(255,255,255,.62);}
+    .gq-form-bottom{display:flex;align-items:flex-end;justify-content:flex-start;gap:24px;margin-top:22px;padding-top:22px;border-top:1px solid rgba(255,255,255,.07);flex-wrap:wrap;}
+    .gq-verify{display:flex;flex-direction:column;gap:8px;}
+    .gq-verify-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+    .gq-verify-q{min-height:46px;padding:0 14px;display:inline-flex;align-items:center;border-radius:10px;background:#141414;border:1px solid rgba(255,255,255,.1);color:#FFFFFF;font-size:14px;font-weight:700;white-space:nowrap;}
+    .gq-verify-row input{width:110px;height:46px;padding:0 12px;border-radius:10px;border:1px solid rgba(255,255,255,.1);background:#141414;color:#FFFFFF;font:500 14px/1 'Inter',sans-serif;outline:none;}
+    .gq-verify-row input:focus{border-color:.rgba(255,90,31,.7);box-shadow:0 0 0 3px .rgba(255,90,31,.12);}
+    .gq-refresh{width:42px;height:42px;border-radius:10px;border:1px solid rgba(255,255,255,.12);background:transparent;color:rgba(255,255,255,.82);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;}
+    .gq-refresh:hover{color:#fff;border-color:.rgba(255,90,31,.45);background:.rgba(255,90,31,.08);}
+    .gq-submit{min-height:48px;min-width:200px;padding:0 34px;border:0;border-radius:10px;background:linear-gradient(135deg,#FF5A1F 0%,#FF8A3D 100%);color:#FFFFFF;font:700 15px/1 'Inter',sans-serif;cursor:pointer;transition:transform .2s ease, background-color .2s ease, box-shadow .2s ease;box-shadow:0 12px 28px .rgba(255,90,31,.2);margin-left:0;margin-right:auto;}
+    .gq-submit:focus-visible{outline:2px solid .rgba(255,90,31,.7);outline-offset:2px;}
+    .gq-submit:hover{filter:brightness(1.06);transform:translateY(-1px);box-shadow:0 12px 28px rgba(255,90,31,.28);}
+    .gq-status{margin-top:14px;min-height:1.2em;font-size:13px;line-height:1.6;color:rgba(255,255,255,.78);}
+    .gq-status.is-error{color:#FF8A3D;}
+    .gq-status.is-success{color:#FF8A3D;}
+    /* Right column */
+    .gq-side{display:flex;flex-direction:column;gap:24px;min-width:0;position:sticky;top:96px;align-self:start;}
+    .gq-call-card{padding:26px;display:flex;align-items:flex-start;justify-content:space-between;gap:20px;background:linear-gradient(180deg,#141414,#141414);}
+    .gq-call-card h3{margin:0 0 10px;font-family:'Space Grotesk','Inter',sans-serif;font-size:28px;line-height:1.2;letter-spacing:-.02em;color:#FFFFFF;}
+    .gq-call-card p{margin:0;color:var(--gq-muted);font-size:15px;line-height:1.8;max-width:420px;}
+    .gq-call-btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:10px;background:transparent;border:1px solid .rgba(255,90,31,.55);color:#fff;font-size:14px;font-weight:700;white-space:nowrap;transition:all .2s ease;flex:0 0 auto;}
+    .gq-call-btn:hover{background:.rgba(255,90,31,.1);transform:translateY(-1px);}
+    .gq-info-card{padding:28px;}
+    .gq-info-block{padding:22px 0;border-top:1px solid rgba(255,255,255,.07);}
+    .gq-info-block:first-child{padding-top:0;border-top:0;}
+    .gq-info-block h3{margin:0 0 16px;font-family:'Space Grotesk','Inter',sans-serif;font-size:20px;color:#FFFFFF;}
+    .gq-offices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;}
+    .gq-office{min-width:0;}
+    .gq-office-head{display:flex;align-items:center;gap:10px;margin-bottom:10px;color:#FFFFFF;font-size:15px;font-weight:700;}
+    .gq-office-flag{font-size:20px;line-height:1;}
+    .gq-office a{color:#FFFFFF;}
+    .gq-office a:hover{color:var(--gq-accent);}
+    .gq-office p{margin:0;color:var(--gq-muted);font-size:14px;line-height:1.8;}
+    .gq-meta-list{list-style:none;margin:0;padding:0;display:grid;gap:10px;}
+    .gq-meta-list li,.gq-meta-list a{color:rgba(255,255,255,.82);font-size:14px;line-height:1.75;}
+    .gq-meta-list a:hover{color:var(--gq-accent);}
+    .gq-label-muted{color:rgba(255,255,255,.78);}
+    /* FAQ */
+    .gq-faq{padding:34px 0 84px;}
+    .gq-faq-head{text-align:center;margin-bottom:28px;}
+    .gq-faq-head h2{margin:0;font-family:'Space Grotesk','Inter',sans-serif;font-size:clamp(32px,4.5vw,52px);line-height:1.1;letter-spacing:-.03em;color:#FFFFFF;}
+    .gq-faq-list{max-width:980px;margin:0 auto;display:grid;gap:14px;}
+    .gq-faq-item{background:#141414;border:1px solid rgba(255,255,255,.08);border-radius:16px;overflow:hidden;}
+    .gq-faq-q{width:100%;padding:20px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px;background:transparent;border:0;color:#FFFFFF;text-align:left;font:600 17px/1.45 'Inter',sans-serif;cursor:pointer;}
+    .gq-faq-q:hover{background:rgba(255,255,255,.02);}
+    .gq-faq-icon{width:28px;height:28px;flex:0 0 auto;position:relative;color:var(--gq-accent);}
+    .gq-faq-icon::before,.gq-faq-icon::after{content:"";position:absolute;background:currentColor;border-radius:2px;transition:transform .2s ease, opacity .2s ease;}
+    .gq-faq-icon::before{width:16px;height:2px;top:13px;left:6px;}
+    .gq-faq-icon::after{width:2px;height:16px;top:6px;left:13px;}
+    .gq-faq-item.open .gq-faq-icon::after{transform:scaleY(0);opacity:0;}
+    .gq-faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;}
+    .gq-faq-a-inner{padding:0 22px 22px;color:rgba(255,255,255,.78);font-size:15px;line-height:1.85;}
+    .gq-faq-a-inner p{margin:0;}
+    .gq-faq-a-inner p + p{margin-top:10px;}
+    /* Footer */
+    .gq-footer{background:#000000;border-top:1px solid rgba(255,255,255,.07);padding:56px 0 0;}
+    .gq-footer-grid{width:min(var(--gq-max),calc(100% - 48px));margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) repeat(4,minmax(0,.55fr));gap:34px;padding-bottom:34px;}
+    .gq-footer-brand img{height:40px;width:auto;margin-bottom:18px;}
+    .gq-footer-brand p{margin:0 0 18px;max-width:320px;color:rgba(255,255,255,.78);font-size:14px;line-height:1.8;}
+    .gq-footer-contact{list-style:none;margin:0;padding:0;display:grid;gap:10px;}
+    .gq-footer-contact li,.gq-footer-contact a{color:rgba(255,255,255,.82);font-size:14px;line-height:1.7;}
+    .gq-footer-contact a:hover,.gq-footer-col a:hover{color:var(--gq-accent);}
+    .gq-footer-socials{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap;}
+    .gq-footer-socials a{width:36px;height:36px;border-radius:10px;border:1px solid rgba(255,255,255,.1);display:inline-flex;align-items:center;justify-content:center;color:rgba(255,255,255,.82);background:#141414;}
+    .gq-footer-socials a:hover{color:#fff;border-color:.rgba(255,90,31,.45);background:.rgba(255,90,31,.08);}
+    .gq-footer-col h4{margin:0 0 16px;color:#FFFFFF;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;}
+    .gq-footer-col a{display:block;padding:6px 0;color:rgba(255,255,255,.78);font-size:14px;line-height:1.6;}
+    .gq-badges{width:min(var(--gq-max),calc(100% - 48px));margin:0 auto;padding:18px 0;border-top:1px solid rgba(255,255,255,.07);border-bottom:1px solid rgba(255,255,255,.07);display:flex;gap:12px;flex-wrap:wrap;}
+    .gq-badge{display:inline-flex;align-items:center;min-height:38px;padding:0 14px;border-radius:999px;background:#141414;border:1px solid rgba(255,255,255,.08);color:rgba(255,255,255,.82);font-size:12px;font-weight:600;}
+    .gq-bottom{width:min(var(--gq-max),calc(100% - 48px));margin:0 auto;padding:20px 0 28px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;}
+    .gq-bottom-links{display:flex;gap:10px 18px;flex-wrap:wrap;}
+    .gq-bottom-links a,.gq-bottom-copy{color:rgba(255,255,255,.62);font-size:13px;line-height:1.7;}
+    .gq-bottom-links a:hover{color:#fff;}
+    .gq-top-btn{position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:#141414;color:#fff;display:none;align-items:center;justify-content:center;cursor:pointer;z-index:60;box-shadow:0 10px 24px rgba(0,0,0,.28);}
+    .gq-top-btn.show{display:inline-flex;}
+    .gq-top-btn:hover{background:linear-gradient(135deg,#FF5A1F 0%,#FF8A3D 100%);border-color:#FF8A3D;}
+
+    @media (max-width: 1120px){.gq-grid{grid-template-columns:1fr;}.gq-side{position:static;top:auto;}.gq-footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+    @media (max-width: 760px){
+      .gq-main{padding-top:108px;}
+      .gq-container,.gq-hero-inner,.gq-footer-grid,.gq-badges,.gq-bottom{width:min(var(--gq-max),calc(100% - 40px));}
+      .gq-hero{min-height:300px;padding:48px 0 44px;}
+      .gq-hero p{font-size:15px;}
+      .gq-form-card,.gq-info-card,.gq-call-card{padding:22px;}
+      .gq-fields{grid-template-columns:1fr;}
+      .gq-phone-row{grid-template-columns:124px minmax(0,1fr);}
+      .gq-offices{grid-template-columns:1fr;}
+      .gq-call-card{flex-direction:column;align-items:flex-start;}
+      .gq-form-bottom{flex-direction:column;align-items:stretch;}
+      .gq-submit{width:100%;margin-left:0;}
+      .gq-faq-q{font-size:16px;padding:18px 18px;}
+      .gq-faq-a-inner{padding:0 18px 18px;}
+    }
+    @media (max-width: 520px){
+      .gq-container,.gq-hero-inner,.gq-footer-grid,.gq-badges,.gq-bottom{width:min(var(--gq-max),calc(100% - 32px));}
+      .gq-phone-row{grid-template-columns:1fr;}
+      .gq-footer-grid{grid-template-columns:1fr;gap:24px;}
+      .gq-verify-row input{width:96px;}
+    }
+  </style>
+</head>
+<body class="get-quote-page">
+<header class="site-header">
+  <div class="top-bar">
+    <div class="top-bar-inner">
+      <div class="top-bar-left">
+        <a href="mailto:info@drivasoft.com">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          <span>info@drivasoft.com</span>
+        </a>
+        <span class="top-sep" aria-hidden="true"></span>
+        <a href="tel:+92514592013">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>+92 51 459 2013</span>
+        </a>
+      </div>
+      <div class="top-bar-right">
+        <div class="top-socials">
+          <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg></a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+        </div>
+        <a class="top-quote-btn" href="get-a-quote.html">Get a Quote</a>
+      </div>
+    </div>
+  </div>
+  <div class="header-inner">
+    <a class="brand brand--logo" href="index.html" aria-label="Drivasoft home">
+      <img class="site-logo site-logo--header" src="assets/images/logo.png" alt="Drivasoft logo">
+    </a>
+    <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="about.html">About Us</a>
+      <a class="nav-link" href="projects.html">Projects</a>
+      <div class="nav-item">
+        <button type="button" class="nav-trigger" aria-expanded="false" aria-haspopup="true">Services <i class="chevron" aria-hidden="true"></i></button>
+        <div class="dropdown dropdown-mega" role="menu" aria-label="Services menu">
+          <div class="mega-inner">
+            <div class="mega-grid">
+              <a class="mega-link" href="services.html#health-care" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 8.6a4.5 4.5 0 0 0-7.8-3L12 6.6l-1-1a4.5 4.5 0 0 0-7.8 3c0 1.4.6 2.7 1.6 3.6L12 19.5l7.2-7.3c1-.9 1.6-2.2 1.6-3.6Z"/></svg></span><span class="mega-label">Health Care</span></a><a class="mega-link" href="services.html#ecommerce" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 5-7"/><path d="M14 6h5v5"/></svg></span><span class="mega-label">E-Commerce</span></a><a class="mega-link" href="services.html#media-entertainment" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3Z"/><circle cx="12" cy="13" r="3.2"/></svg></span><span class="mega-label">Media & Entertainment</span></a><a class="mega-link" href="services.html#education" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4.5A2.5 2.5 0 0 1 4.5 2H10a2 2 0 0 1 2 2v16a2 2 0 0 0-2-2H4.5A2.5 2.5 0 0 1 2 15.5z"/><path d="M22 4.5A2.5 2.5 0 0 0 19.5 2H14a2 2 0 0 0-2 2v16a2 2 0 0 1 2-2h5.5a2.5 2.5 0 0 0 2.5-2.5z"/></svg></span><span class="mega-label">Education</span></a><a class="mega-link" href="services.html#oil-gas" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3C9 7 6 10.5 6 14a6 6 0 0 0 12 0c0-3.5-3-7-6-11Z"/><path d="M9 15a3 3 0 0 0 3 3"/></svg></span><span class="mega-label">Oil & Gas</span></a><a class="mega-link" href="services.html#agriculture" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.2"/><path d="m21 15-4.5-4.5L5 22"/></svg></span><span class="mega-label">Agriculture</span></a><a class="mega-link" href="services.html#fintech" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg></span><span class="mega-label">FinTech</span></a><a class="mega-link" href="services.html#ev" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 1.5"/><path d="M10 2h4"/></svg></span><span class="mega-label">EV</span></a><a class="mega-link" href="services.html#on-demand" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-8-8 18-2.2-7.2L3 11Z"/><path d="m10.8 13.2 3.2 3.2"/></svg></span><span class="mega-label">On-Demand</span></a><a class="mega-link" href="services.html#real-estate" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7"/><path d="M5 9v10h14V9"/><path d="M9 19v-5h6v5"/></svg></span><span class="mega-label">Real Estate</span></a><a class="mega-link" href="services.html#automotive" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h-.5A1.5 1.5 0 0 1 3 15.5V13l2.2-4.5A2 2 0 0 1 7 7.5h8.3a2 2 0 0 1 1.6.8L20 12l1 .5v3a1.5 1.5 0 0 1-1.5 1.5H18"/><circle cx="7.5" cy="16.5" r="1.8"/><circle cx="16.5" cy="16.5" r="1.8"/><path d="M9.3 17h5.4"/></svg></span><span class="mega-label">Automotive</span></a><a class="mega-link" href="services.html#fitness-wellness" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 12.5 12 20l-7.5-7.5a4.5 4.5 0 1 1 6.4-6.3l1.1 1.1 1.1-1.1a4.5 4.5 0 1 1 6.4 6.3Z"/><path d="M8 12h2l1 2 2-4 1 2h2"/></svg></span><span class="mega-label">Fitness & Wellness</span></a><a class="mega-link" href="services.html#banking" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/><path d="M6 15h4"/></svg></span><span class="mega-label">Banking</span></a><a class="mega-link" href="services.html#saas" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V4h3"/><path d="M20 7V4h-3"/><path d="M4 17v3h3"/><path d="M20 17v3h-3"/><rect x="8" y="8" width="8" height="8" rx="1"/></svg></span><span class="mega-label">SaaS - Software</span></a><a class="mega-link" href="services.html#social-media" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-8-5 18-4-7-9-3Z"/><path d="M12 14 21 3"/></svg></span><span class="mega-label">Social Media</span></a><a class="mega-link" href="services.html#aviation" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H7a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7z"/><path d="M14 2v5h5"/><path d="M9 13h6"/><path d="M9 17h4"/></svg></span><span class="mega-label">Aviation</span></a><a class="mega-link" href="services.html#insurance" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 20 6v5c0 5.5-3.5 8.5-8 10-4.5-1.5-8-4.5-8-10V6l8-3Z"/><path d="M9.5 9.5 12 7l2.5 2.5L12 12z"/><path d="M7 14.5 9.5 12 12 14.5 9.5 17z"/><path d="M12 14.5 14.5 12 17 14.5 14.5 17z"/></svg></span><span class="mega-label">Insurance</span></a><a class="mega-link" href="services.html#consultants" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v4"/><path d="M15 1v4"/><path d="M9 19v4"/><path d="M15 19v4"/><path d="M1 9h4"/><path d="M1 15h4"/><path d="M19 9h4"/><path d="M19 15h4"/></svg></span><span class="mega-label">Consultants & Professional Firms</span></a><a class="mega-link" href="services.html#restaurant" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10"/><path d="M7 12h3"/><path d="M14 12h3"/><path d="M7 16h3"/></svg></span><span class="mega-label">Restaurant</span></a><a class="mega-link" href="services.html#travel" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 9 11l4 4 7-10"/><path d="M14 5h6v6"/><path d="M3 21h18"/></svg></span><span class="mega-label">Travel</span></a><a class="mega-link" href="services.html#logistics" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 18V6a2 2 0 0 0-2-2H4v14"/><path d="M14 9h4l3 4v5h-7V9Z"/><circle cx="7.5" cy="18" r="2"/><circle cx="17.5" cy="18" r="2"/><path d="M9.5 18h6"/></svg></span><span class="mega-label">Transportation & Logistics</span></a><a class="mega-link" href="services.html#telecommunications" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M10 18h4"/><path d="M10 6h4"/></svg></span><span class="mega-label">Telecommunications</span></a><a class="mega-link" href="services.html#manufacturing" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M13 21V11l6-3v13"/><path d="M8 9h1"/><path d="M8 13h1"/><path d="M8 17h1"/><path d="M16 13h1"/><path d="M16 17h1"/></svg></span><span class="mega-label">Manufacturing</span></a><a class="mega-link" href="services.html#medical-billing" role="menuitem"><span class="mega-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M12 11v5"/><path d="M9.5 13.5h5"/></svg></span><span class="mega-label">Medical Billing</span></a>
+            </div>
+          </div>
+        </div></div>
+      <a class="nav-link" href="blog.html">Blog</a>
+      <a class="nav-link" href="contact.html">Contact Us</a>
+    </nav>
+  </div>
+</header>
+
+<main class="gq-main">
+  <section class="gq-hero" aria-labelledby="gq-hero-title">
+    <div class="gq-hero-bg" aria-hidden="true">
+      <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1600&q=80" alt="">
+    </div>
+    <div class="gq-hero-inner">
+      <span class="gq-eyebrow">GET A QUOTE</span>
+      <h1 id="gq-hero-title">Bring Your Ideas to Life with Custom Digital Solutions</h1>
+      <p>Share your vision with our team and receive a personalized solution built around your goals, timeline and budget.</p>
+    </div>
+  </section>
+
+  <section class="gq-section" aria-labelledby="gq-touch-title">
+    <div class="gq-container">
+      <div class="gq-section-head">
+        <p class="gq-kicker">GET IN TOUCH</p>
+        <h2 id="gq-touch-title">Let’s build something meaningful together.</h2>
+        <p>Reach out for inquiries, assistance, or collaboration opportunities that help you achieve your business goals.</p>
+      </div>
+
+      <div class="gq-grid">
+        <div class="gq-card gq-form-card">
+          <h3 class="gq-form-title">Lets Get Started</h3>
+          <form id="gqForm" novalidate>
+            <div class="gq-block">
+              <p class="gq-block-label">PROJECT DETAILS</p>
+              <div class="gq-fields">
+                <div class="gq-field">
+                  <label for="gq-project-name">PROJECT NAME *</label>
+                  <input id="gq-project-name" name="projectName" type="text" placeholder="e.g. AI Customer Portal" required>
+                </div>
+                <div class="gq-field">
+                  <label for="gq-category">PROJECT CATEGORY *</label>
+                  <div class="gq-select-wrap">
+                    <select id="gq-category" name="category" required>
+                      <option value="" selected disabled>Select a category</option>
+                      <option>AI &amp; Automation</option>
+                      <option>Web Development</option>
+                      <option>Mobile App</option>
+                      <option>SaaS Platform</option>
+                      <option>IoT &amp; Cloud</option>
+                      <option>UI/UX Design</option>
+                    </select>
+                    <span class="gq-select-caret" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m6 9 6 6 6-6"/></svg></span>
+                  </div>
+                </div>
+                <div class="gq-field">
+                  <label for="gq-customer">ARE YOU A NEW OR EXISTING CUSTOMER? *</label>
+                  <div class="gq-select-wrap">
+                    <select id="gq-customer" name="customerType" required>
+                      <option value="" selected disabled>Select one</option>
+                      <option>New Customer</option>
+                      <option>Existing Customer</option>
+                    </select>
+                    <span class="gq-select-caret" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m6 9 6 6 6-6"/></svg></span>
+                  </div>
+                </div>
+                <div class="gq-field">
+                  <label for="gq-budget">BUDGET</label>
+                  <div class="gq-select-wrap">
+                    <select id="gq-budget" name="budget">
+                      <option value="" selected>Select a budget range</option>
+                      <option>Under $5,000</option>
+                      <option>$5,000 – $15,000</option>
+                      <option>$15,000 – $50,000</option>
+                      <option>$50,000+</option>
+                    </select>
+                    <span class="gq-select-caret" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m6 9 6 6 6-6"/></svg></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="gq-block">
+              <p class="gq-block-label">CONTACT INFORMATION</p>
+              <div class="gq-fields">
+                <div class="gq-field">
+                  <label for="gq-name">FULL NAME *</label>
+                  <input id="gq-name" name="fullName" type="text" placeholder="Your full name" required>
+                </div>
+                <div class="gq-field">
+                  <label for="gq-phone">MOBILE NUMBER *</label>
+                  <div class="gq-phone-row">
+                    <div class="gq-country" id="gqCountryPicker">
+                      <button type="button" class="gq-country-trigger" id="gqCountryTrigger" aria-haspopup="listbox" aria-expanded="false" aria-label="Select country code">
+                        <img class="gq-flag" id="gqCountryFlag" src="https://flagcdn.com/w40/pk.png" alt="Pakistan" width="20" height="15">
+                        <span class="gq-code" id="gqCountryCode">+92</span>
+                        <svg class="gq-caret" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                      </button>
+                      <div class="gq-country-panel" id="gqCountryPanel" hidden>
+                        <div class="gq-country-search-wrap">
+                          <input type="text" class="gq-country-search" id="gqCountrySearch" placeholder="Search country or code" aria-label="Search country or code">
+                        </div>
+                        <ul class="gq-country-list" id="gqCountryList" role="listbox" aria-label="Country codes"></ul>
+                      </div>
+                      <input type="hidden" name="countryCode" id="gq-country-code" value="+92">
+                    </div>
+                    <input id="gq-phone" name="phone" type="tel" placeholder="300 1234567" required>
+                  </div>
+                </div>
+                <div class="gq-field">
+                  <label for="gq-email">EMAIL ADDRESS *</label>
+                  <input id="gq-email" name="email" type="email" placeholder="you@company.com" required>
+                </div>
+                <div class="gq-field">
+                  <span class="gq-label" id="gq-contact-method-label">PREFERRED CONTACT METHOD</span>
+                  <div class="gq-checks" role="radiogroup" aria-labelledby="gq-contact-method-label">
+                    <label class="gq-check"><input type="radio" name="preferredContactMethod" value="Phone" checked><span class="gq-check-box" aria-hidden="true"><svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5 6.5 12 13 4"/></svg></span><span class="gq-check-text">Phone</span></label>
+                    <label class="gq-check"><input type="radio" name="preferredContactMethod" value="Email"><span class="gq-check-box" aria-hidden="true"><svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5 6.5 12 13 4"/></svg></span><span class="gq-check-text">Email</span></label>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="gq-block">
+              <p class="gq-block-label">PROJECT DESCRIPTION</p>
+              <div class="gq-fields">
+                <div class="gq-field full">
+                  <label for="gq-description">PROJECT DESCRIPTION *</label>
+                  <textarea id="gq-description" name="description" placeholder="Tell us about your goals, challenges, timeline, and what success looks like..." required></textarea>
+                </div>
+                <div class="gq-field full">
+                  <span class="gq-label">ADDITIONAL PROJECT FILES (OPTIONAL)</span>
+                  <div class="gq-upload">
+                    <label class="gq-file-btn">
+                      <input type="file" id="gq-files" name="files" multiple>
+                      <span>Choose files</span>
+                    </label>
+                    <div class="gq-upload-meta">
+                      <strong id="gqFileName">No files selected</strong>
+                      <p>You may attach up to 5 files under 100MB each.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="gq-form-bottom">
+                <div class="gq-verify">
+                  <label class="gq-label" for="gq-captcha">WHAT IS <span id="gqCaptchaQ">1 + 3</span>? *</label>
+                  <div class="gq-verify-row">
+                    <span class="gq-verify-q" aria-hidden="true" id="gqCaptchaBadge">1 + 3</span>
+                    <input id="gq-captcha" name="captcha" type="text" inputmode="numeric" autocomplete="off" required>
+                    <button type="button" class="gq-refresh" id="gqCaptchaRefresh" aria-label="Refresh verification question">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
+                    </button>
+                  </div>
+                </div>
+                <button type="submit" class="gq-submit">Send</button>
+              </div>
+              <div class="gq-status" id="gqStatus" aria-live="polite"></div>
+            </div>
+          </form>
+        </div>
+
+        <div class="gq-side">
+          <div class="gq-card gq-call-card">
+            <div>
+              <h3>Book a Discovery Call</h3>
+              <p>Prefer a live conversation? Schedule a 30-minute call with our team.</p>
+            </div>
+            <a class="gq-call-btn" href="contact.html">Schedule a Call</a>
+          </div>
+
+          <div class="gq-card gq-info-card">
+            <div class="gq-info-block">
+              <h3>Office &amp; Contact Details</h3>
+              <div class="gq-offices">
+                <div class="gq-office">
+                  <div class="gq-office-head"><span class="gq-office-flag" aria-hidden="true">&#127477;&#127472;</span><span>Pakistan Office</span></div>
+                  <p><a href="tel:+92514592013">+92 51 459 2013</a></p>
+                  <p>Office# FF-10, City Center, Wah Cantt, Pakistan</p>
+                </div>
+                <div class="gq-office">
+                  <div class="gq-office-head"><span class="gq-office-flag" aria-hidden="true">&#127482;&#127480;</span><span>International Office</span></div>
+                  <p><a href="tel:+12674896694">+1 (267) 489 6694</a></p>
+                  <p>105 N 5th St, PO Box 461, Emmaus, PA 18049</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="gq-info-block">
+              <h3>Working Hours</h3>
+              <ul class="gq-meta-list">
+                <li><span class="gq-label-muted">Monday – Friday –</span> 09 AM to 06 PM</li>
+                <li><span class="gq-label-muted">Saturday – Sunday –</span> Closed</li>
+              </ul>
+            </div>
+
+            <div class="gq-info-block">
+              <h3>Our Email</h3>
+              <ul class="gq-meta-list">
+                <li><a href="mailto:info@drivasoft.com">info@drivasoft.com</a></li>
+                <li><a href="mailto:sales@drivasoft.com">sales@drivasoft.com</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gq-faq" aria-labelledby="gq-faq-title">
+    <div class="gq-container">
+      <div class="gq-faq-head">
+        <h2 id="gq-faq-title">Frequently Asked Questions</h2>
+      </div>
+      <div class="gq-faq-list" id="gqFaq">
+        <article class="gq-faq-item open">
+          <button type="button" class="gq-faq-q" aria-expanded="true" aria-controls="gq-faq-1" id="gq-faq-q1">
+            <span>How can I request a quote from Drivasoft?</span>
+            <span class="gq-faq-icon" aria-hidden="true"></span>
+          </button>
+          <div class="gq-faq-a" id="gq-faq-1" role="region" aria-labelledby="gq-faq-q1" style="max-height:220px;">
+            <div class="gq-faq-a-inner">
+              <p>Fill out the quote form with your project details, contact information, and a short description of what you need. Once submitted, our team reviews your requirements and gets back to you with a tailored recommendation, estimated timeline, and next steps.</p>
+            </div>
+          </div>
+        </article>
+        <article class="gq-faq-item">
+          <button type="button" class="gq-faq-q" aria-expanded="false" aria-controls="gq-faq-2" id="gq-faq-q2">
+            <span>Is there a fee for requesting a quote?</span>
+            <span class="gq-faq-icon" aria-hidden="true"></span>
+          </button>
+          <div class="gq-faq-a" id="gq-faq-2" role="region" aria-labelledby="gq-faq-q2">
+            <div class="gq-faq-a-inner"><p>No. Requesting a quote from Drivasoft is completely free and comes with no obligation.</p></div>
+          </div>
+        </article>
+        <article class="gq-faq-item">
+          <button type="button" class="gq-faq-q" aria-expanded="false" aria-controls="gq-faq-3" id="gq-faq-q3">
+            <span>How fast will I receive the quote?</span>
+            <span class="gq-faq-icon" aria-hidden="true"></span>
+          </button>
+          <div class="gq-faq-a" id="gq-faq-3" role="region" aria-labelledby="gq-faq-q3">
+            <div class="gq-faq-a-inner"><p>Most requests receive an initial response within one business day. For complex projects, we may schedule a quick discovery call to make sure the estimate is accurate.</p></div>
+          </div>
+        </article>
+        <article class="gq-faq-item">
+          <button type="button" class="gq-faq-q" aria-expanded="false" aria-controls="gq-faq-4" id="gq-faq-q4">
+            <span>What information do I need to provide in my quote request?</span>
+            <span class="gq-faq-icon" aria-hidden="true"></span>
+          </button>
+          <div class="gq-faq-a" id="gq-faq-4" role="region" aria-labelledby="gq-faq-q4">
+            <div class="gq-faq-a-inner"><p>Share your project goals, the type of solution you need, any timeline or budget expectations, and relevant files or references. The more context you provide, the more precise our proposal can be.</p></div>
+          </div>
+        </article>
+        <article class="gq-faq-item">
+          <button type="button" class="gq-faq-q" aria-expanded="false" aria-controls="gq-faq-5" id="gq-faq-q5">
+            <span>Can I request a quote for custom software or multiple services?</span>
+            <span class="gq-faq-icon" aria-hidden="true"></span>
+          </button>
+          <div class="gq-faq-a" id="gq-faq-5" role="region" aria-labelledby="gq-faq-q5">
+            <div class="gq-faq-a-inner"><p>Yes. We handle custom software, AI solutions, web and mobile development, UI/UX, and multi-service engagements. Just describe the full scope in your request and we’ll structure the quote accordingly.</p></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="gq-footer">
+  <div class="gq-footer-grid">
+    <div class="gq-footer-brand">
+      <a href="index.html" aria-label="Drivasoft home"><img src="assets/images/logo.png" alt="Drivasoft logo"></a>
+      <p>Drivasoft builds intelligent digital products, custom software, and scalable platforms for ambitious businesses worldwide.</p>
+      <ul class="gq-footer-contact">
+        <li>Office# FF-10, City Center, Wah Cantt, Pakistan</li>
+        <li><a href="tel:+92514592013">+92 51 459 2013</a></li>
+        <li><a href="mailto:info@drivasoft.com">info@drivasoft.com</a></li>
+      </ul>
+      <div class="gq-footer-socials" aria-label="Social links">
+        <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.64-1.85 3.37-1.85 3.61 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM3.56 20.45h3.56V9H3.56v11.45Z"/></svg></a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2Zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4h-9Zm10.25 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/></svg></a>
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46H15.2c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/></svg></a>
+      </div>
+    </div>
+    <div class="gq-footer-col">
+      <h4>Useful Links</h4>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="projects.html">Projects</a>
+      <a href="services.html">Services</a>
+      <a href="blog.html">Blog</a>
+      <a href="shop.html">Shop</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="get-a-quote.html">Get a Quote</a>
+    </div>
+    <div class="gq-footer-col">
+      <h4>Gallery</h4>
+      <a href="about.html">About Drivasoft</a>
+      <a href="index.html#testimonials">Client Testimonial</a>
+      <a href="blog.html">Insights</a>
+      <a href="about.html">Careers</a>
+      <a href="about.html">Life at Drivasoft</a>
+    </div>
+    <div class="gq-footer-col">
+      <h4>OUR SERVICES</h4>
+      <a href="services.html#ai">Artificial Intelligence</a>
+      <a href="services.html#web">Web Development</a>
+      <a href="services.html#mobile">Mobile Development</a>
+      <a href="services.html#design">UI/UX &amp; Graphics Designing</a>
+      <a href="services.html#marketing">Digital Marketing</a>
+      <a href="services.html#crm">CRM Solutions</a>
+    </div>
+    <div class="gq-footer-col">
+      <h4>Connect Us</h4>
+      <a href="tel:+92514592013">+92 51 459 2013</a>
+      <a href="tel:+12674896694">+1 (267) 489 6694</a>
+      <a href="mailto:info@drivasoft.com">info@drivasoft.com</a>
+      <a href="mailto:sales@drivasoft.com">sales@drivasoft.com</a>
+      <a href="contact.html">Schedule a Call</a>
+    </div>
+  </div>
+
+  <div class="gq-badges" aria-label="Trust badges">
+    <span class="gq-badge">Trusted Delivery</span>
+    <span class="gq-badge">Secure &amp; Confidential</span>
+    <span class="gq-badge">Global Clients</span>
+    <span class="gq-badge">24/7 Support Mindset</span>
+  </div>
+
+  <div class="gq-bottom">
+    <div class="gq-bottom-links">
+      <a href="contact.html">Terms &amp; Conditions</a>
+      <a href="contact.html">Privacy Policy</a>
+      <a href="contact.html">Security</a>
+      <a href="contact.html">Cookies</a>
+    </div>
+    <div class="gq-bottom-copy">© 2026 Drivasoft - All Rights Reserved</div>
+  </div>
+</footer>
+
+<button class="gq-top-btn" id="gqTopBtn" aria-label="Scroll to top" type="button">
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m6 11 6-6 6 6"/></svg>
+</button>
+
+<script src="assets/js/main.js"></script>
+<script>
+  (function () {
+    // Native selects: rotate custom caret on focus/open
+    document.querySelectorAll('.gq-select-wrap select').forEach(sel => {
+      const wrap = sel.closest('.gq-select-wrap');
+      const open = () => wrap && wrap.classList.add('is-open');
+      const close = () => wrap && wrap.classList.remove('is-open');
+      sel.addEventListener('focus', open);
+      sel.addEventListener('click', open);
+      sel.addEventListener('mousedown', open);
+      sel.addEventListener('blur', close);
+      sel.addEventListener('change', () => { close(); sel.blur(); });
+      sel.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') { close(); sel.blur(); }
+        if (e.key === ' ' || e.key === 'Enter' || e.key === 'ArrowDown' || e.key === 'ArrowUp') open();
+      });
+    });
+
+    // Country picker
+    const picker = document.getElementById('gqCountryPicker');
+    const trigger = document.getElementById('gqCountryTrigger');
+    const panel = document.getElementById('gqCountryPanel');
+    const list = document.getElementById('gqCountryList');
+    const search = document.getElementById('gqCountrySearch');
+    const flag = document.getElementById('gqCountryFlag');
+    const codeLabel = document.getElementById('gqCountryCode');
+    const hidden = document.getElementById('gq-country-code');
+    const countries = [
+      { name:'Pakistan', code:'+92', iso:'pk' },{ name:'United States', code:'+1', iso:'us' },{ name:'United Kingdom', code:'+44', iso:'gb' },
+      { name:'United Arab Emirates', code:'+971', iso:'ae' },{ name:'Saudi Arabia', code:'+966', iso:'sa' },{ name:'Canada', code:'+1', iso:'ca' },
+      { name:'Australia', code:'+61', iso:'au' },{ name:'Germany', code:'+49', iso:'de' },{ name:'France', code:'+33', iso:'fr' },
+      { name:'India', code:'+91', iso:'in' },{ name:'Turkey', code:'+90', iso:'tr' },{ name:'Qatar', code:'+974', iso:'qa' }
+    ];
+    function render(filter) {
+      const q = (filter || '').toLowerCase().trim();
+      list.innerHTML = '';
+      countries.filter(c => !q || c.name.toLowerCase().indexOf(q) !== -1 || c.code.indexOf(q) !== -1).forEach(c => {
+        const li = document.createElement('li');
+        li.className = 'gq-country-option';
+        li.setAttribute('role','option');
+        li.tabIndex = 0;
+        li.innerHTML = '<img src="https://flagcdn.com/w40/' + c.iso + '.png" alt="" width="20" height="15" loading="lazy"><span>' + c.name + '</span><span>' + c.code + '</span>';
+        function select() {
+          flag.src = 'https://flagcdn.com/w40/' + c.iso + '.png';
+          flag.alt = c.name;
+          codeLabel.textContent = c.code;
+          hidden.value = c.code;
+          close();
+          trigger.focus();
+        }
+        li.addEventListener('click', select);
+        li.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); select(); } });
+        list.appendChild(li);
+      });
+    }
+    function open(){ panel.hidden = false; trigger.setAttribute('aria-expanded','true'); render(search.value); search.focus(); }
+    function close(){ panel.hidden = true; trigger.setAttribute('aria-expanded','false'); }
+    if (trigger) {
+      trigger.addEventListener('click', function(e){ e.preventDefault(); panel.hidden ? open() : close(); });
+      if (search) search.addEventListener('input', function(){ render(search.value); });
+      document.addEventListener('click', function(e){ if (picker && !picker.contains(e.target)) close(); });
+      document.addEventListener('keydown', function(e){ if (e.key === 'Escape') close(); });
+      render('');
+    }
+
+    // File label
+    const fileInput = document.getElementById('gq-files');
+    const fileName = document.getElementById('gqFileName');
+    if (fileInput && fileName) {
+      fileInput.addEventListener('change', function () {
+        const files = Array.from(fileInput.files || []);
+        if (!files.length) { fileName.textContent = 'No files selected'; return; }
+        if (files.length > 5) { fileName.textContent = 'Please select up to 5 files.'; fileInput.value = ''; return; }
+        const tooBig = files.find(f => f.size > 100 * 1024 * 1024);
+        if (tooBig) { fileName.textContent = 'Each file must be under 100MB.'; fileInput.value = ''; return; }
+        fileName.textContent = files.length === 1 ? files[0].name : files.length + ' files selected';
+      });
+    }
+
+    // Captcha + form validation
+    const form = document.getElementById('gqForm');
+    const status = document.getElementById('gqStatus');
+    const captchaQ = document.getElementById('gqCaptchaQ');
+    const captchaBadge = document.getElementById('gqCaptchaBadge');
+    const captchaInput = document.getElementById('gq-captcha');
+    const refresh = document.getElementById('gqCaptchaRefresh');
+    let answer = 4;
+    function newCaptcha() {
+      const a = Math.floor(Math.random() * 7) + 1;
+      const b = Math.floor(Math.random() * 7) + 1;
+      answer = a + b;
+      const text = a + ' + ' + b;
+      if (captchaQ) captchaQ.textContent = text;
+      if (captchaBadge) captchaBadge.textContent = text;
+      if (captchaInput) captchaInput.value = '';
+    }
+    if (refresh) refresh.addEventListener('click', newCaptcha);
+    newCaptcha();
+
+    if (form) {
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        status.className = 'gq-status';
+        status.textContent = '';
+        if (!form.checkValidity()) {
+          status.classList.add('is-error');
+          status.textContent = 'Please complete all required fields before sending.';
+          form.reportValidity();
+          return;
+        }
+        const val = parseInt((captchaInput.value || '').trim(), 10);
+        if (val !== answer) {
+          status.classList.add('is-error');
+          status.textContent = 'Verification answer is incorrect. Please try again.';
+          newCaptcha();
+          return;
+        }
+        status.classList.add('is-success');
+        status.textContent = 'Thank you! Your quote request has been received. Our team will contact you shortly.';
+        form.reset();
+        hidden.value = '+92';
+        flag.src = 'https://flagcdn.com/w40/pk.png';
+        flag.alt = 'Pakistan';
+        codeLabel.textContent = '+92';
+        if (fileName) fileName.textContent = 'No files selected';
+        newCaptcha();
+      });
+    }
+
+    // FAQ accordion
+    const faqItems = Array.from(document.querySelectorAll('.gq-faq-item'));
+    function setFaq(item, open) {
+      const btn = item.querySelector('.gq-faq-q');
+      const panel = item.querySelector('.gq-faq-a');
+      item.classList.toggle('open', open);
+      btn.setAttribute('aria-expanded', String(open));
+      panel.style.maxHeight = open ? (panel.scrollHeight + 'px') : '0px';
+    }
+    faqItems.forEach(item => {
+      const btn = item.querySelector('.gq-faq-q');
+      const open = item.classList.contains('open');
+      const panel = item.querySelector('.gq-faq-a');
+      panel.style.maxHeight = open ? (panel.scrollHeight + 'px') : '0px';
+      btn.setAttribute('aria-expanded', String(open));
+      btn.addEventListener('click', function () {
+        const isOpen = item.classList.contains('open');
+        faqItems.forEach(i => setFaq(i, false));
+        if (!isOpen) setFaq(item, true);
+      });
+    });
+    window.addEventListener('resize', function () {
+      const open = document.querySelector('.gq-faq-item.open .gq-faq-a');
+      if (open) open.style.maxHeight = open.scrollHeight + 'px';
+    });
+
+    // Scroll top
+    const topBtn = document.getElementById('gqTopBtn');
+    function onScroll() { topBtn.classList.toggle('show', window.scrollY > 500); }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+    topBtn.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+  })();
+</script>
+</body>
+</html>
